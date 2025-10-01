@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "title": "Login issue",
+        "description": "User cannot log in with valid credentials. Tried multiple times, still unable to access account.",
+        "customer": "John Doe",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-24T10:15:00Z"
+    },
+    {
+        "id": 2,
+        "title": "Payment failed",
+        "description": "Customer's payment was declined despite having sufficient balance. Tried multiple cards, still failed.",
+        "customer": "Jane Smith",
+        "priority": "Urgent",
+        "status": "In-progress",
+        "createdAt": "2025-09-23T15:40:00Z"
+    },
+    {
+        "id": 3,
+        "title": "Slow website performance",
+        "description": "Website loads very slowly during peak hours. Users are reporting delays and timeout errors frequently.",
+        "customer": "David Lee",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-22T09:20:00Z"
+    },
+    {
+        "id": 4,
+        "title": "Feature request: Dark mode",
+        "description": "Customer requested a dark mode for better accessibility. Suggest implementing a toggle switch for users.",
+        "customer": "Emma Wilson",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-21T11:05:00Z"
+    },
+    {
+        "id": 5,
+        "title": "Account locked",
+        "description": "User account locked after multiple failed login attempts. Needs verification to unlock the account immediately.",
+        "customer": "Chris Martin",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-20T14:30:00Z"
+    },
+    {
+        "id": 6,
+        "title": "Mobile app crash",
+        "description": "The app crashes on Android 14 when clicking the profile tab. Users cannot proceed, urgent fix required.",
+        "customer": "Sophia Brown",
+        "priority": "Urgent",
+        "status": "In-progress",
+        "createdAt": "2025-09-19T08:50:00Z"
+    },
+    {
+        "id": 7,
+        "title": "Password reset email not received",
+        "description": "Customer didn't receive password reset email despite multiple attempts. Needs investigation of email server.",
+        "customer": "Michael Green",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-18T12:15:00Z"
+    },
+    {
+        "id": 8,
+        "title": "Order not delivered",
+        "description": "Order #2031 was marked as delivered but customer didn't receive it. Investigate courier and confirm delivery status.",
+        "customer": "Laura Davis",
+        "priority": "High",
+        "status": "In-progress",
+        "createdAt": "2025-09-17T17:25:00Z"
+    },
+    {
+        "id": 9,
+        "title": "Refund request",
+        "description": "Customer requesting refund for a defective product. Verify order and initiate refund process immediately.",
+        "customer": "Daniel Clark",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-16T09:00:00Z"
+    },
+    {
+        "id": 10,
+        "title": "UI bug on checkout page",
+        "description": "The checkout button overlaps the total price on smaller screens. Needs urgent fix to improve UX across devices.",
+        "customer": "Mia Johnson",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-15T10:45:00Z"
+    }
+]
