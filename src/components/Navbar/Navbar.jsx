@@ -14,7 +14,7 @@ const Navbar = () => {
                         <li><a>Home</a></li>
                         <li><a>FAQ</a></li>
                         <li><a>Changelog</a></li>
-                        <li><a>Blog</a></li>
+                        <li><a>Blogs</a></li>
                         <li><a>Download</a></li>
                     </ul>
                 </div>
